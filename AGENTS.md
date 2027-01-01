@@ -26,3 +26,7 @@ python demo_mobile.py --mode light
 Inspect each exit status and its output. [test_all.py](test_all.py) prints a final completion banner even if a child failed. The mobile demo simulates sync progress. A local run supports a claim about the demo. Claims about an operating node, independent retention, restoration or device performance require measurements from those systems.
 
 For documentation changes, resolve example paths against the public tree and label dependencies on separately installed components. In the pull request, name the starting revision, changed paths, command and result, and the next check a maintainer can repeat. Keep private vault contents, user annotations and infrastructure details out of examples and reports.
+
+## ESCAPE handoff
+
+Apply ESCAPE Genesis Gateway V11.1 and ESCAPE Genesis Harmonic Engine to the checks below. For a reader change, choose a redistributable sample and name the edition, book, chapter and expected text. Open it through the documented public reading route from a clean temporary home. Reopen it offline and compare the display and provenance with the same input. Record the exact commit, public command, result and any reader path still missing evidence.
