@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T04:46:10Z",
-  "source_commit": "646b6f8d290739190b8b1fe1bec7ed6c64991057",
+  "generated_at": "2027-01-01T04:57:09Z",
+  "source_commit": "af0083580332220f281b21b435b90c97c15fedf6",
   "repo": {
     "id": "chain-breaker-public-repo",
     "full_name": "kaibuzz0/Chain-breaker-public-repo",
@@ -253,6 +253,20 @@
   "agent_ops": {},
   "activity": [
     {
+      "id": "af0083580332220f281b21b435b90c97c15fedf6",
+      "type": "commit",
+      "title": "Merge pull request #3 from kaibuzz0/docs/escape-reproducibility-handoff",
+      "timestamp": "2026-12-31T20:57:01-08:00",
+      "url": "https://github.com/kaibuzz0/Chain-breaker-public-repo/commit/af0083580332220f281b21b435b90c97c15fedf6"
+    },
+    {
+      "id": "2a60caaabf24e9bb67fda6191ff7c606162ea9f8",
+      "type": "commit",
+      "title": "Document ESCAPE checks and evidence for repository workers",
+      "timestamp": "2026-12-31T20:55:20-08:00",
+      "url": "https://github.com/kaibuzz0/Chain-breaker-public-repo/commit/2a60caaabf24e9bb67fda6191ff7c606162ea9f8"
+    },
+    {
       "id": "646b6f8d290739190b8b1fe1bec7ed6c64991057",
       "type": "commit",
       "title": "Merge pull request #2 from kaibuzz0/feature/offline-passage-reader",
@@ -307,20 +321,6 @@
       "title": "Add games README",
       "timestamp": "2026-07-25T19:54:04-05:00",
       "url": "https://github.com/kaibuzz0/Chain-breaker-public-repo/commit/6472319c2e27db8c9ea7290c0275e1f3a67a3b8a"
-    },
-    {
-      "id": "ace39523c5e8d3ad10cbab16d1842fdc2f675b71",
-      "type": "commit",
-      "title": "Add cheesy game: BibleMemoryMatch.py",
-      "timestamp": "2026-07-25T19:53:51-05:00",
-      "url": "https://github.com/kaibuzz0/Chain-breaker-public-repo/commit/ace39523c5e8d3ad10cbab16d1842fdc2f675b71"
-    },
-    {
-      "id": "c888fe2b215f27f5fd1c6ed1ff2480f6bf7fb3a6",
-      "type": "commit",
-      "title": "Add cheesy game: ChainBreakerSnake.py",
-      "timestamp": "2026-07-25T19:53:50-05:00",
-      "url": "https://github.com/kaibuzz0/Chain-breaker-public-repo/commit/c888fe2b215f27f5fd1c6ed1ff2480f6bf7fb3a6"
     }
   ],
   "links": [
