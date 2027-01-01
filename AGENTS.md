@@ -10,6 +10,12 @@ Display source wording, translation, editorial notes and devotional interpretati
 
 ## Check the public path
 
+For the public passage reader, run the regression suite and the export/reopen example in [the usage guide](USAGE_GUIDE.md#public-offline-reader). The suite uses the bundled fictional edition and disposable notes databases. Verify that reading and exporting succeed with only the standard library.
+
+```sh
+python -m unittest discover -s tests -p test_passage_reader.py -v
+```
+
 From a disposable checkout root, run the affected public demo directly. For changes to the anchoring or mobile examples, use the following commands.
 
 ```sh

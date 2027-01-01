@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "edition": {
+    "id": "reading-room-example",
+    "revision": "1",
+    "title": "The Window Table · reader fixture",
+    "language": "en",
+    "editor": "Chain Breaker public reader example",
+    "tradition": "Original fictional prose for a software test",
+    "source": "This example edition, composed for the public offline reader",
+    "rights": "The original fixture text may be copied and redistributed with its source and rights statement.",
+    "redistribution": "permitted"
+  },
+  "passages": [
+    {
+      "id": "reading-room:1",
+      "boundary": "Paragraph 1",
+      "source_wording": "At the window table, Mara flattened the curled index card with a blue glass bead.",
+      "editorial_note": "The bead marks the first card in this fictional reading-room exercise.",
+      "redistribution": "permitted"
+    },
+    {
+      "id": "reading-room:2",
+      "boundary": "Paragraph 2",
+      "source_wording": "Across the aisle, an empty card waited for the next shelf number.",
+      "redistribution": "permitted"
+    }
+  ]
+}
