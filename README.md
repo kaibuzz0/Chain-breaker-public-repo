@@ -19,6 +19,16 @@ Chain-Breaker is a **distributed scripture preservation system** that:
 
 ## 🚀 Quick Start
 
+### Read a passage offline
+
+With Python 3.11 or later, run this command from the public checkout to open the bundled reading-room example.
+
+```sh
+python passage_reader.py show reading-room:1
+```
+
+The sample is original fictional prose for testing. The reader shows the edition, source, rights and passage boundary alongside the text. It runs offline using the Python standard library. See the [offline reader guide](USAGE_GUIDE.md#public-offline-reader) to list IDs, keep a private note, or export a permitted passage.
+
 ### 🚀 Quick Install (Windows)
 
 **One-Click Installer:**
@@ -106,9 +116,9 @@ git clone https://github.com/kaibuzz0/chain-breaker.git
 
 ## 📖 Documentation
 
-- [INSTALL.md](INSTALL.md) - Full installation guide
-- [USAGE.md](USAGE.md) - How to use
-- [docs/](docs/) - Detailed documentation
+- [INSTALL_GUIDE.md](INSTALL_GUIDE.md) - Installation guide
+- [USAGE_GUIDE.md](USAGE_GUIDE.md) - Public reader and full vault commands
+- [ARCHITECTURE.md](ARCHITECTURE.md) - Architecture overview
 
 ---
 
